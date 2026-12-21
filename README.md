@@ -38,7 +38,6 @@ TinyASRApp/
 ## Talablar
 
 - **macOS** (Apple Silicon yoki Intel / Hackintosh)
-- **Xcode** (loyihani yig‘ish uchun)
 - **Majburiy ruxsatlar:**
   - `Accessibility` — `CGEvent` orqali `Cmd + V` tugmasini yuborish uchun.
   - `Microphone` — ovoz yozish uchun.
